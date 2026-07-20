@@ -1,5 +1,7 @@
 # CheL.md (.md-checklist Parser) 📝
 
+https://youtube.com/shorts/HZhudbrrB5w?si=I3stnzclQ87B4q8S
+
 A minimalist, highly customizable Android home screen widget for interacting with your local Markdown (`.md`) to-do lists. 
 
 With **Markdown Widget**, you can view and toggle your daily tasks directly from your Android home screen without ever opening a separate app. All changes are instantly saved to your original Markdown file, making it perfect for Obsidian, Logseq, or any local folder-based productivity setup.
