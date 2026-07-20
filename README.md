@@ -15,6 +15,15 @@ With **Markdown Widget**, you can view and toggle your daily tasks directly from
 - **Quick Actions**: Handy shortcuts on the widget to open settings (`⋯`) or force-refresh the file content (`↻`).
 - **Privacy First**: 100% offline, open-source, and requires zero internet permissions.
 
+## ✨ Screenshots
+
+<img width="270" height="600" alt="Theme_1" src="https://github.com/user-attachments/assets/7adc93f4-d621-422b-a97b-f71b05723057" />
+
+<img width="270" height="600" alt="Theme_2" src="https://github.com/user-attachments/assets/e7667885-137f-44ce-9270-dc5bc82cb19b" />
+
+<img width="270" height="600" alt="Settings" src="https://github.com/user-attachments/assets/f74cf1f7-046e-4d19-8516-ebf8c8c7f0f4" />
+
+
 ## 🛠️ Requirements & Tech Stack
 
 - **Minimum OS**: Android 12 (API Level 31+)
@@ -41,6 +50,14 @@ With **Markdown Widget**, you can view and toggle your daily tasks directly from
 - **Виджет**: скролл, системная тема, кастомизация цвета элементов (HEX), размера по горизонтали и вертикали.
 - **Обновление**: автоматическое обновление файла после редактирования.
 
+## ✨ Скриншоты
+
+<img width="270" height="600" alt="Theme_1" src="https://github.com/user-attachments/assets/7adc93f4-d621-422b-a97b-f71b05723057" />
+
+<img width="270" height="600" alt="Theme_2" src="https://github.com/user-attachments/assets/e7667885-137f-44ce-9270-dc5bc82cb19b" />
+
+<img width="270" height="600" alt="Settings" src="https://github.com/user-attachments/assets/f74cf1f7-046e-4d19-8516-ebf8c8c7f0f4" />
+
 ## 🛠️ Требования и Технологии
 
 - **ОС**: Android 12 (API Level 31+) и выше.
@@ -52,3 +69,5 @@ With **Markdown Widget**, you can view and toggle your daily tasks directly from
 1. Склонируйте репозиторий: `git clone https://github.com/spacebagel/MdWidget.git`
 2. Откройте проект в Android Studio.
 3. Соберите и запустите приложение (Run).
+
+<img width="123" height="123" alt="neuro_bagel" src="https://github.com/spacebagel/site/blob/main/src/assets/neuro_bagel.png?raw=true" />
