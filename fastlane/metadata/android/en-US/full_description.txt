@@ -1,0 +1,10 @@
+Markdown Widget (CheL.md) is a simple, lightweight Android home screen widget that lets you view and interact with your markdown-based to-do lists without ever opening a full app.
+
+Features:
+- Parse `.md` files stored anywhere on your device.
+- Supports standard Markdown checkbox syntax (`- [ ]` and `- [x]`).
+- Check and uncheck tasks directly from your home screen widget. The changes are instantly saved to your original file.
+- Highly customizable appearance: use the system theme, or define your own custom HEX colors for the background, text, and checkboxes.
+- Full transparency control with alpha sliders.
+- Quick settings shortcut directly from the widget.
+- Free, open source, and built with privacy in mind (no internet permissions required).
