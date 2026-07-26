@@ -13,6 +13,8 @@ local.properties
 .gradle/
 build/
 */build/
+release/
+app/release/
 gradle-app.setting
 !gradle-wrapper.jar
 
